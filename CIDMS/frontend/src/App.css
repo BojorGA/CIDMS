@@ -1,0 +1,45 @@
+/* Global styles */
+.App {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+/* Custom styles for CRM */
+.table-responsive {
+  overflow-x: auto;
+}
+
+.badge {
+  padding: 0.5em 0.8em;
+  font-weight: 500;
+}
+
+.card {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  border: none;
+}
+
+.card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.btn {
+  border-radius: 4px;
+}
+
+.form-control, .form-select {
+  border-radius: 4px;
+}
+
+/* Dashboard card icons */
+.dashboard-icon {
+  font-size: 2.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.8rem;
+  }
+}
